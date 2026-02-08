@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>P2P Private Chat</title>
+    <script src="https://kit.fontawesome.com/e37d2779a2.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="sidebar">
+        
+        <h2>🔒 Segure Chat P2p</h2>
+
+        <input type="text" id="nickname" placeholder="Tu nombre...">
+        <input type="text" id="idconectar" placeholder="Código Secreto de Sala">
+        <button id="btn-conectar">ENTRAR A SALA</button>
+        <p id="status-p2p" style="display:flex;justify-content: center;align-items: center;">Estado: Offline</p>
+    </div>
+
+    <div class="chat-main">
+        <div id="mensajes" class="mensajes-container">
+            <div class="sistema">⚠️ Debes ingresar el código de sala para desbloquear el chat.</div>
+        </div>
+        <div class="input-container">
+            <textarea id="texto-mensaje" placeholder="Chat bloqueado..." disabled></textarea>
+            <button id="btn-enviar" disabled><i class="fa-solid fa-paper-plane"></i></button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
